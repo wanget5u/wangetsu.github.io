@@ -13,30 +13,36 @@
         <h1>Maciej Gałgan</h1>
         <h2>Game Designer/Programmer & 3D Artist | Game Dev Student</h2>
         <div class="links">
-            <a href="images/CV.pdf" target="_blank">CV</a>
+            <a href="content/CV.pdf" target="_blank">CV</a>
             <a href="https://github.com/wanget5u" target="_blank">GitHub</a>
             <a href="https://www.youtube.com/@wangetsu8132/videos" target="_blank">YouTube</a>
+            <a href="https://x.com/Wangetsu4444" target="_blank">Twitter</a>
         </div>
     </header>
+
+    <section id="latest-videos" hidden>
+        <div class="section-head">
+            <h3 class="section-title">Latest on YouTube</h3>
+            <a class="section-link" href="https://www.youtube.com/@wangetsu8132/videos" target="_blank">All videos &rarr;</a>
+        </div>
+        <div class="yt-grid" id="yt-grid"></div>
+    </section>
 
     <section id="projects">
         <h3 class="section-title">My work</h3>
         <div class="projects-grid">
 
-            <div class="card" data-target="modal-catalyst">
+            <div class="card" data-project="catalyst">
                 <div class="media-container">
-                    <video loop muted playsinline class="portfolio-video" poster="images/the catalyst/title_screen.png">
-                        <source src="videos/the catalyst/ezgif-6661d5fb8946f9fa.mp4" type="video/mp4">
-                    </video>
+                    <img src="content/the catalyst/The_Catalyst_I7mXx5Vl1i.png" alt="The Catalyst" loading="lazy">
                 </div>
                 <div class="card-content">
                     <div class="card-title">The Catalyst (Diploma project)</div>
                     <span class="card-role">Gameplay Programmer & 3D Artist</span>
                     <p class="card-desc">Project focused on custom system solutions and a full content creation cycle.</p>
                     <ul class="features">
-                        <li>Procedural animations designer</li>
-                        <li>3D modelling and content creation</li>
-                        <li>Originator of the project idea</li>
+                        <li>Architected core software foundations and gameplay loops</li>
+                        <li>Independently executed the 3D art pipeline</li>
                     </ul>
                     <div class="tags">
                         <span class="tag">C#</span>
@@ -46,11 +52,9 @@
                 </div>
             </div>
 
-            <div class="card" data-target="modal-dogmatic">
+            <div class="card" data-project="dogmatic">
                 <div class="media-container">
-                    <video loop muted playsinline class="portfolio-video" poster="images/dogmatic/dogmatic.png">
-                        <source src="videos/dogmatic/2026-04-20 01-13-50.mp4" type="video/mp4">
-                    </video>
+                    <img src="content/dogmatic/Godot_v4.7.2-stable_win64_oM4jH0RsYR.jpg" alt="Dogmatic" loading="lazy">
                 </div>
                 <div class="card-content">
                     <div class="card-title">Dogmatic</div>
@@ -59,19 +63,42 @@
                     <ul class="features">
                         <li>Responsive, snappy movement</li>
                         <li>Everything made by my own hands</li>
+                        <li>Levels built in TrenchBroom</li>
                     </ul>
                     <div class="tags">
                         <span class="tag">GDScript / C++</span>
                         <span class="tag">Godot</span>
                         <span class="tag">Blender</span>
+                        <span class="tag">TrenchBroom</span>
                     </div>
                 </div>
             </div>
 
-            <div class="card" data-target="modal-rhythm">
+            <div class="card" data-project="crescent">
                 <div class="media-container">
-                    <video loop muted playsinline class="portfolio-video" poster="images/rhythm breaker/menu.png">
-                        <source src="videos/rhythm breaker/2025-11-30 05-35-34.mp4" type="video/mp4">
+                    <video loop muted playsinline preload="none" class="portfolio-video" poster="content/crescentgl/CrescentGL_MB3DmCqRWf.jpg">
+                        <source src="content/crescentgl/crescent _ 5.mp4" type="video/mp4">
+                    </video>
+                </div>
+                <div class="card-content">
+                    <div class="card-title">CrescentGL (Game/Rendering Engine)</div>
+                    <span class="card-role">Solo Developer</span>
+                    <p class="card-desc">My OpenGL learning project.</p>
+                    <ul class="features">
+                        <li>Developed core engine architecture</li>
+                        <li>Godot-inspired hierarchical scene graph</li>
+                    </ul>
+                    <div class="tags">
+                        <span class="tag">C / C++</span>
+                        <span class="tag">OpenGL</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card" data-project="rhythm">
+                <div class="media-container">
+                    <video loop muted playsinline preload="none" class="portfolio-video" poster="content/rhythm breaker/menu.png">
+                        <source src="content/rhythm breaker/2025-11-30 05-35-34.mp4" type="video/mp4">
                     </video>
                 </div>
                 <div class="card-content">
@@ -89,10 +116,10 @@
                 </div>
             </div>
 
-            <div class="card" data-target="modal-treasure">
+            <div class="card" data-project="treasure">
                 <div class="media-container">
-                    <video loop muted playsinline class="portfolio-video" poster="images/treasure hunter/zen_xn5KhcDHj4.png">
-                        <source src="videos/treasure hunter/treasure hunter showcase.mp4" type="video/mp4">
+                    <video loop muted playsinline preload="none" class="portfolio-video" poster="content/treasure hunter/zen_xn5KhcDHj4.png">
+                        <source src="content/treasure hunter/treasure hunter showcase.mp4" type="video/mp4">
                     </video>
                 </div>
                 <div class="card-content">
@@ -111,30 +138,9 @@
                 </div>
             </div>
 
-            <div class="card" data-target="modal-crescent">
+            <div class="card" data-project="roguelike">
                 <div class="media-container">
-                    <video loop muted playsinline class="portfolio-video" poster="images/crescent/crescent_qONnKulw06.png">
-                        <source src="videos/crescent/2026-04-20 01-32-42.mp4" type="video/mp4">
-                    </video>
-                </div>
-                <div class="card-content">
-                    <div class="card-title">Crescent (Game Engine)</div>
-                    <span class="card-role">Solo Developer</span>
-                    <p class="card-desc">My attempt at making a Game Engine in C from scratch</p>
-                    <ul class="features">
-                        <li>Developed core engine architecture</li>
-                    </ul>
-                    <div class="tags">
-                        <span class="tag">C</span>
-                        <span class="tag">Raylib</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="card" data-target="modal-roguelike">
-                <div class="media-container">
-                    <video loop muted playsinline class="portfolio-video" poster="images/roguelike/2.PNG">
-                    </video>
+                    <img src="content/roguelike/2.PNG" alt="Rogue Like Game Project" loading="lazy">
                 </div>
                 <div class="card-content">
                     <div class="card-title">Rogue Like Game Project</div>
@@ -152,39 +158,24 @@
 
     <section id="blender-gallery">
         <h3 class="section-title">3D Assets & Models (Blender)</h3>
-        <div class="timeline-block">
-            <h4 class="timeline-date">Recent Works</h4>
-            <div class="gallery-grid">
-                <div class="gallery-item"><img src="images/blender/shotgun_render.png"></div>
-                <div class="gallery-item"><img src="images/blender/character2.png"></div>
-                <div class="gallery-item"><img src="images/blender/revolver.png"></div>
-                <div class="gallery-item"><img src="images/blender/shield.png"></div>
-                <div class="gallery-item"><img src="images/blender/kit_castle.png"></div>
-                <div class="gallery-item"><img src="images/blender/bow.png"></div>
-                <div class="gallery-item"><img src="images/blender/tower.png"></div>
-                <div class="gallery-item"><img src="images/blender/bar.png"></div>
-                <div class="gallery-item"><img src="images/blender/shotgunmerge.png"></div>
-                <div class="gallery-item"><img src="images/blender/character1.png"></div>
-                <div class="gallery-item"><img src="images/blender/blender_ELTClfMDxw.png"></div>
-                <div class="gallery-item"><img src="images/the catalyst/castle.png"></div>
-            </div>
-        </div>
+        <div class="gallery-grid" id="blender-grid"></div>
     </section>
 
     <section class="skills-container">
         <h3 class="section-title">Tools & Technologies</h3>
         <div class="skills-list">
+            <span class="skill-item">C</span>
+            <span class="skill-item">C#</span>
             <span class="skill-item">C++</span>
             <span class="skill-item">Unreal Engine</span>
-            <span class="skill-item">C#</span>
-            <span class="skill-item">Unity</span>
+            <span class="skill-item">Unity Engine</span>
             <span class="skill-item">Godot (GDScript)</span>
-            <span class="skill-item">C</span>
-            <span class="skill-item">Python</span>
+            <span class="skill-item">OpenGL</span>
             <span class="skill-item">Java</span>
             <span class="skill-item">Blender</span>
+            <span class="skill-item">Substance Painter</span>
+            <span class="skill-item">TrenchBroom</span>
             <span class="skill-item">Git</span>
-            <span class="skill-item">Procedural Animations</span>
             <span class="skill-item">Reaper</span>
         </div>
     </section>
@@ -194,117 +185,25 @@
     </footer>
 </div>
 
-<div class="modal" id="modal-catalyst">
-    <div class="modal-content">
-        <span class="close-btn">&times;</span>
-        <h2>The Catalyst</h2>
-        <div class="modal-media-grid">
-            <video controls><source src="videos/the catalyst/ezgif-6661d5fb8946f9fa.mp4" type="video/mp4"></video>
-            <video controls><source src="videos/the catalyst/realRagdollShowcase.mp4" type="video/mp4"></video>
-            <video controls><source src="videos/the catalyst/collisionDataShowcase.mp4" type="video/mp4"></video>
-            <video controls><source src="videos/the catalyst/moving_showcase.mp4" type="video/mp4"></video>
-            <video controls><source src="videos/the catalyst/ezgif-2b1680fb38e039a8.mp4" type="video/mp4"></video>
-            <video controls><source src="videos/the catalyst/crouch_bow.mp4" type="video/mp4"></video>
-            <video controls><source src="videos/the catalyst/procedural_foot.mp4" type="video/mp4"></video>
-            <video controls><source src="videos/the catalyst/weapon_trail.mp4" type="video/mp4"></video>
-            <video controls><source src="videos/the catalyst/ezgif-306a3eb64d6d81b6.mp4" type="video/mp4"></video>
-            <video controls><source src="videos/the catalyst/ezgif-3d3f087794cfb5b8.mp4" type="video/mp4"></video>
-            <video controls><source src="videos/the catalyst/ezgif-336fee6087064118.mp4" type="video/mp4"></video>
-            <video controls><source src="videos/the catalyst/ezgif-38584c47a56a9d4e.mp4" type="video/mp4"></video>
-            <video controls><source src="videos/the catalyst/attackshowcase.mp4" type="video/mp4"></video>
-            <video controls><source src="videos/the catalyst/animshowcase2.mp4" type="video/mp4"></video>
-            <video controls><source src="videos/the catalyst/animshowcase.mp4" type="video/mp4"></video>
+<div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-labelledby="viewer-title">
+    <div class="viewer-header">
+        <div class="viewer-heading">
+            <h2 id="viewer-title"></h2>
+            <span class="viewer-counter" id="viewer-counter"></span>
         </div>
+        <div class="viewer-links" id="viewer-links"></div>
+        <button class="viewer-close" id="viewer-close" aria-label="Close">&times;</button>
     </div>
-</div>
-
-<div class="modal" id="modal-dogmatic">
-    <div class="modal-content">
-        <span class="close-btn">&times;</span>
-        <h2>Dogmatic</h2>
-        <div class="modal-media-grid">
-            <img src="images/dogmatic/dogmatic.png">
-            <div class="video-wrapper">
-                <video controls width="100%" height="auto"><source src="videos/dogmatic/2026-05-02 20-39-45.mp4" type="video/mp4"></video>
-                <video controls width="100%" height="auto"><source src="videos/dogmatic/2026-04-20 01-13-50.mp4" type="video/mp4"></video>
-                <div class="gallery-item"><img src="images/dogmatic/Godot_v4.6.2-stable_win64_EJc5NHipQa.jpg"></div>
-                <video controls width="100%" height="auto"><source src="videos/dogmatic/2026-04-18 21-38-46.mp4" type="video/mp4"></video>
-                <video controls width="100%" height="auto"><source src="videos/dogmatic/2026-04-17 18-35-36.mp4" type="video/mp4"></video>
-                <video controls width="100%" height="auto"><source src="videos/dogmatic/2026-04-18 02-19-59.mp4" type="video/mp4"></video>
-            </div>
-        </div>
+    <div class="viewer-stage" id="viewer-stage">
+        <button class="viewer-nav prev" id="viewer-prev" aria-label="Previous">&#8249;</button>
+        <div class="viewer-media" id="viewer-media"></div>
+        <button class="viewer-nav next" id="viewer-next" aria-label="Next">&#8250;</button>
     </div>
+    <div class="viewer-strip" id="viewer-strip"></div>
 </div>
 
-<div class="modal" id="modal-rhythm">
-    <div class="modal-content">
-        <span class="close-btn">&times;</span>
-        <h2>Rhythm Breaker</h2>
-        <div class="modal-media-grid">
-            <div class="links">
-                <a href="https://github.com/Filipustyyy/Rhythm-Breaker" target="_blank">Github</a>
-            </div>
-            <img src="images/rhythm breaker/menu.png" alt="Rhythm Breaker Menu">
-            <div class="video-wrapper">
-                <video controls width="100%" height="auto"><source src="videos/rhythm breaker/2025-11-30 05-35-34.mp4" type="video/mp4"></video>
-            </div>
-        </div>
-    </div>
-</div>
-
-<div class="modal" id="modal-treasure">
-    <div class="modal-content">
-        <span class="close-btn">&times;</span>
-        <h2>Treasure Hunter</h2>
-        <div class="modal-media-grid">
-            <div class="links">
-                <a href="https://github.com/aldem42/2025_11c_03_6week" target="_blank">Github</a>
-            </div>
-            <img src="images/treasure hunter/zen_xn5KhcDHj4.png" alt="Treasure Hunter">
-            <div class="video-wrapper">
-                <video controls width="100%" height="auto"><source src="videos/treasure hunter/treasure hunter showcase.mp4" type="video/mp4"></video>
-            </div>
-            <img src="images/treasure hunter/new_game_menu.png">
-            <img src="images/treasure hunter/load_menu.png">
-            <img src="images/treasure hunter/settings_menu.png">
-        </div>
-    </div>
-</div>
-
-<div class="modal" id="modal-crescent">
-    <div class="modal-content">
-        <span class="close-btn">&times;</span>
-        <h2>Crescent Engine</h2>
-        <div class="modal-media-grid">
-            <div class="links">
-                <a href="https://github.com/wanget5u/crescent" target="_blank">Github</a>
-            </div>
-            <img src="images/crescent/crescent_qONnKulw06.png" alt="Crescent Engine">
-            <video controls width="100%" height="auto"><source src="videos/crescent/2026-04-20 01-32-42.mp4" type="video/mp4"></video>
-        </div>
-    </div>
-</div>
-
-<div class="modal" id="modal-roguelike">
-    <div class="modal-content">
-        <span class="close-btn">&times;</span>
-        <h2>Crescent Engine</h2>
-        <div class="modal-media-grid">
-            <div class="links">
-                <a href="https://github.com/wanget5u/Rogue_Like_Game_Project" target="_blank">Github</a>
-            </div>
-            <img src="images/roguelike/2.PNG">
-            <img src="images/roguelike/1.PNG">
-            <img src="images/roguelike/3.PNG">
-        </div>
-    </div>
-</div>
-
-<div class="modal" id="image-modal">
-    <span class="close-btn" id="close-image-modal">&times;</span>
-    <img class="lightbox-content" id="lightbox-img" src="" alt="Enlarged view">
-</div>
-
+<script src="media.js"></script>
+<script src="videos.js"></script>
 <script src="script.js"></script>
 </body>
 </html>
